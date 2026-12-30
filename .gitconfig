@@ -1,0 +1,16 @@
+[user]
+	name = Márton Spiteller
+	email = spitellermarton@gmail.com
+[core]
+	editor = code --wait --new-window
+	autocrlf = input
+[diff]
+	tool = code
+[difftool "code"]
+	cmd = code --wait --diff $LOCAL $REMOTE
+[merge]
+	tool = code
+[mergetool "code"]
+	cmd = code --wait --merge "$REMOTE" "$LOCAL" "$BASE" "$MERGED"
+[init]
+  defaultBranch = main
